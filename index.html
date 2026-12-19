@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Velta · Italo Nascimento</title>
+<meta name="claude:search" content="Site de link na bio do Instagram de um fisioterapeuta de atletas amadores, sócio do Velta, centro de treinamento e reabilitação em Itapema. Abre com um retrato em tela cheia, botões de agendamento pelo WhatsApp, manifesto com modalidades esportivas, sobre, serviços com fotos, depoimentos de pacientes do Google, para quem é, perguntas frequentes, galeria do espaço, etapas do atendimento e localização. Visual verde escuro, laranja vibrante e branco com tipografia serifada e a estrela de seis pontas. Também chamada de linktree, cartão de visita digital ou landing page.">
+<meta name="description" content="Italo Nascimento, fisioterapeuta de atletas amadores e sócio do Velta Centro de Treinamento e Reabilitação, em Meia Praia, Itapema/SC. Reabilitação de lesões, fisioterapia ortopédica, prevenção e performance para quem corre, pedala, nada, luta e joga.">
+<meta name="theme-color" content="#1E4850">
+<meta property="og:title" content="Italo Nascimento · Fisioterapia para atletas amadores">
+<meta property="og:description" content="Fisioterapia para atletas amadores em Itapema/SC: tratar a lesão, voltar ao esporte e treinar com menos risco.">
+<meta property="og:image" content="assets/fotos/italo-velta.jpg">
+<link rel="icon" href="assets/logo-cores.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="assets/fotos/hero.jpg" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --verde:#1E4850; --verde-2:#213F46; --verde-3:#45676C; --verde-4:#A7B6B8;
+  --laranja:#F32301; --rosa:#F2BDB5;
+  --branco:#F2F2F2; --tinta:#1E4850;
+  --raio:22px;
+  color-scheme:light;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--branco);color:var(--tinta);font:16px/1.65 "Merriweather",Georgia,serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-weight:800;letter-spacing:-.015em;margin:0}
+p{margin:0 0 14px}
+.wrap{width:min(100% - 40px,1180px);margin-inline:auto;position:relative;z-index:1}
+.grao{position:relative}
+.grao::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.09;mix-blend-mode:overlay;z-index:0;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.contorno{position:absolute;fill:none;stroke-width:1.4;stroke-linejoin:round;pointer-events:none}
+
+/* ============ HERO ============ */
+.hero{background:var(--verde);color:var(--branco);overflow:hidden}
+.hero-foto{position:relative;height:min(78svh,720px);overflow:hidden}
+.hero-foto .bg{width:100%;height:100%;object-fit:cover;object-position:50% 30%;transform:scale(1.08);animation:zoom 2.4s cubic-bezier(.2,.7,.2,1) forwards}
+.hero-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,72,80,.35) 0%,rgba(30,72,80,0) 22%,rgba(30,72,80,0) 50%,var(--verde) 98%)}
+@keyframes zoom{to{transform:scale(1)}}
+.hero-logo{position:absolute;top:calc(18px + env(safe-area-inset-top));left:20px;width:58px;z-index:2}
+.hero-texto{position:relative;z-index:2;margin-top:-150px;padding-bottom:40px}
+.selo{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--rosa);margin-bottom:12px}
+.selo svg{width:14px;height:14px;fill:var(--laranja)}
+.hero h1{font-size:clamp(40px,10.5vw,76px);line-height:1.02}
+.hero .sub{font-size:16px;color:var(--verde-4);margin:14px 0 0;max-width:34ch}
+.hero .sub b{color:var(--branco);font-weight:700}
+
+.links{display:grid;gap:12px;margin-top:30px}
+.btn{display:flex;align-items:center;gap:14px;min-height:62px;padding:14px 20px;border-radius:18px;text-decoration:none;font-weight:700;font-size:16px;line-height:1.25;transition:transform .2s ease,background .2s ease}
+.btn svg{flex:none;width:24px;height:24px}
+.btn small{display:block;font-weight:400;font-size:13px;opacity:.85;margin-top:2px}
+.btn .seta{margin-left:auto;width:18px;height:18px;opacity:.7;transition:transform .2s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn:hover .seta{transform:translate(2px,-2px)}
+.btn:focus-visible{outline:3px solid var(--rosa);outline-offset:3px}
+.btn.principal{background:var(--laranja);color:#fff;box-shadow:0 10px 30px -10px rgba(243,35,1,.7)}
+.btn.principal:hover{background:#ff3a17}
+.btn.vidro{background:rgba(242,242,242,.08);color:var(--branco);border:1.5px solid rgba(242,242,242,.25);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.btn.vidro:hover{background:rgba(242,242,242,.15)}
+
+/* ============ MANIFESTO ============ */
+.manifesto{background:var(--laranja);color:#fff;overflow:hidden;padding:72px 0}
+.manifesto .contorno{stroke:var(--verde);width:420px;height:420px;right:-170px;top:-80px}
+.manifesto blockquote{margin:0;font-size:clamp(32px,8.4vw,68px);line-height:1.06;font-weight:800;max-width:15ch}
+.manifesto blockquote em{font-style:italic;font-weight:300}
+.manifesto p{margin:22px 0 0;font-size:15px;color:#ffe3dd;max-width:40ch}
+.mods{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px;max-width:640px}
+.mods li{border:1.5px solid rgba(255,255,255,.55);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:700;color:#fff;background:rgba(255,255,255,.08)}
+
+/* ============ SEÇÕES ============ */
+section{padding:80px 0}
+.titulo{display:flex;align-items:center;gap:10px;font-size:clamp(30px,7vw,48px);line-height:1.06;color:var(--laranja);margin-bottom:28px}
+.titulo svg{flex:none;width:22px;height:22px;fill:currentColor}
+.intro{font-size:17px;max-width:56ch;color:var(--verde-3);margin:-10px 0 36px}
+
+/* Sobre */
+.sobre-grid{display:grid;gap:34px;align-items:center}
+.sobre-foto{position:relative}
+.sobre-foto img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;border-radius:var(--raio)}
+.sobre-foto .tag{position:absolute;left:16px;bottom:16px;background:var(--verde);color:var(--branco);border-radius:14px;padding:10px 14px;font-size:13px;line-height:1.35}
+.sobre-foto .tag b{display:block;font-size:15px}
+.sobre-texto p{font-size:17px}
+.fatos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:26px}
+.fato{background:#fff;border-radius:16px;padding:16px 14px}
+.fato strong{display:block;font-size:26px;line-height:1;color:var(--laranja)}
+.fato span{display:block;font-size:13px;line-height:1.35;margin-top:8px;color:var(--verde-3)}
+
+/* Serviços */
+.servicos{background:var(--verde);color:var(--branco)}
+.servicos .titulo{color:var(--branco)}
+.servicos .intro{color:var(--verde-4)}
+.cards{display:grid;gap:18px}
+.card{background:var(--verde-2);border-radius:var(--raio);overflow:hidden;display:flex;flex-direction:column}
+.card figure{margin:0;aspect-ratio:4/3;overflow:hidden}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.card:hover img{transform:scale(1.05)}
+.card div{padding:22px 22px 26px}
+.card h3{font-size:22px;line-height:1.2;display:flex;gap:10px;align-items:flex-start}
+.card h3 svg{flex:none;width:16px;height:16px;fill:var(--laranja);margin-top:6px}
+.card p{color:var(--verde-4);font-size:15px;margin:10px 0 0}
+
+.equipe{background:#fff}
+.equipe-foto{margin:0}
+.equipe-foto img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:52% 60%;border-radius:var(--raio)}
+@media (min-width:900px){.equipe-topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:end;margin-bottom:8px}.equipe-foto img{aspect-ratio:2/1;object-position:50% 55%}}
+.praquem{background:var(--branco)}
+.praquem-lista{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.praquem-lista li{background:#fff;border-radius:var(--raio);padding:20px 22px 20px 58px;position:relative}
+.praquem-lista li::before{content:"";position:absolute;left:22px;top:22px;width:22px;height:22px;border-radius:50%;background:var(--laranja) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/14px no-repeat}
+.praquem-lista b{display:block;font-size:17px;color:var(--verde);line-height:1.35}
+.praquem-lista span{display:block;font-size:15px;color:var(--verde-3);margin-top:6px;line-height:1.55}
+.faq{background:var(--branco)}
+.faq-lista{max-width:760px}
+.faq details{background:#fff;border-radius:16px;margin-bottom:10px;overflow:hidden}
+.faq summary{list-style:none;cursor:pointer;padding:18px 54px 18px 20px;font-weight:800;font-size:16.5px;color:var(--verde);position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:26px;font-weight:300;color:var(--laranja);transition:transform .25s}
+.faq details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.faq summary:focus-visible{outline:3px solid var(--laranja);outline-offset:-3px}
+.faq details p{margin:0;padding:0 20px 20px;font-size:15.5px;line-height:1.6;color:var(--verde-3)}
+.faq-cta{display:inline-block;margin-top:14px;font-weight:800;color:var(--laranja);text-decoration:none}
+.faq-cta:hover{text-decoration:underline}
+.endereco .horario{display:block;margin-top:10px;font-size:15px;opacity:.85}
+@media (min-width:900px){.praquem-lista{grid-template-columns:1fr 1fr;gap:16px}}
+/* Depoimentos */
+.depo{background:#fff;overflow:hidden}
+.depo-topo{display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
+.depo-lista{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(20px,calc((100vw - 1180px)/2)) 8px;scroll-padding-inline:max(20px,calc((100vw - 1180px)/2));scrollbar-width:none;list-style:none;margin:0;align-items:stretch}
+.depo-lista::-webkit-scrollbar{display:none}
+.depo-lista:focus-visible{outline:3px solid var(--laranja);outline-offset:4px}
+.depo-card{flex:none;width:min(84vw,380px);scroll-snap-align:center;background:var(--branco);border-radius:var(--raio);padding:24px 22px 22px;display:flex;flex-direction:column;gap:16px;position:relative}
+.depo-card .aspas{position:absolute;right:18px;top:6px;font-size:84px;line-height:1;color:var(--laranja);opacity:.16;font-weight:800}
+.depo-card .estrelas{color:var(--laranja);font-size:17px;letter-spacing:2px}
+.depo-card .caso{display:inline-block;align-self:flex-start;background:var(--verde);color:var(--branco);font-size:12.5px;font-weight:700;border-radius:999px;padding:5px 11px}
+.depo-card blockquote{margin:0;font-size:15.5px;line-height:1.6;color:var(--verde);flex:1}
+.depo-card .autor{text-align:left;display:flex;align-items:center;gap:12px;border-top:1px solid #dfe5e6;padding-top:14px}
+.depo-card .ini{flex:none;width:40px;height:40px;border-radius:50%;background:var(--verde-3);color:#fff;display:grid;place-items:center;font-weight:800}
+.depo-card cite{font-style:normal;font-weight:800;color:var(--verde);display:block}
+.depo-card small{display:block;color:var(--verde-3);font-size:13px}
+.depo-dica{font-size:13px;color:var(--verde-3);text-align:center;margin:16px 0 0}
+@media (min-width:900px){
+  .depo-lista{display:block;columns:3;column-gap:18px;overflow:visible;padding:0;width:min(100% - 40px,1180px);margin-inline:auto}
+  .depo-card{width:auto;break-inside:avoid;margin-bottom:18px}
+  .depo-dica{display:none}
+}
+
+/* Espaço / galeria */
+.espaco{overflow:hidden}
+.gal-topo{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.gal-nav{display:flex;gap:10px;margin-bottom:28px}
+.gal-nav button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--verde);background:transparent;color:var(--verde);cursor:pointer;display:grid;place-items:center;transition:background .2s,color .2s}
+.gal-nav button:hover{background:var(--verde);color:var(--branco)}
+.gal-nav button:focus-visible{outline:3px solid var(--laranja);outline-offset:2px}
+.gal-nav svg{width:20px;height:20px}
+.galeria{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(20px,calc((100vw - 1180px)/2)) 8px;scroll-padding-inline:max(20px,calc((100vw - 1180px)/2));scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.galeria::-webkit-scrollbar{display:none}
+.galeria:focus-visible{outline:3px solid var(--laranja);outline-offset:4px}
+.galeria figure{flex:none;width:min(78vw,360px);margin:0;scroll-snap-align:center;position:relative;border-radius:var(--raio);overflow:hidden;cursor:zoom-in;background:var(--verde)}
+.galeria figure:focus-visible{outline:3px solid var(--laranja);outline-offset:3px}
+.galeria img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.galeria figure:hover img{transform:scale(1.04)}
+.galeria figcaption{position:absolute;inset:auto 0 0 0;padding:40px 18px 16px;color:#fff;font-size:15px;font-weight:700;background:linear-gradient(180deg,transparent,rgba(20,40,45,.85))}
+.pontos{display:flex;justify-content:center;gap:8px;margin-top:20px}
+.pontos i{width:8px;height:8px;border-radius:8px;background:var(--verde-4);transition:width .3s,background .3s}
+.pontos i.on{width:26px;background:var(--laranja)}
+
+/* Foto ampliada */
+dialog{border:0;padding:0;background:transparent;max-width:min(92vw,720px);max-height:92svh;overflow:visible}
+dialog::backdrop{background:rgba(15,30,34,.92)}
+dialog img{max-height:84svh;width:auto;margin:auto;border-radius:16px}
+dialog p{color:#fff;text-align:center;margin:12px 0 0;font-size:15px}
+dialog button{position:fixed;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:0;background:var(--branco);color:var(--verde);font-size:26px;line-height:1;cursor:pointer}
+
+/* Formação */
+.formacao{background:#fff}
+.como-grid{display:grid;gap:36px}
+.como-foto{margin:0}
+.como-foto img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%;border-radius:var(--raio)}
+.como-foto figcaption{font-size:14px;color:var(--verde-3);margin-top:12px}
+@media (min-width:900px){.como-grid{grid-template-columns:minmax(0,1fr) 400px;gap:64px;align-items:center}}
+.linha{list-style:none;margin:0;padding:0;position:relative;max-width:640px}
+.linha::before{content:"";position:absolute;left:9px;top:10px;bottom:10px;width:2px;background:var(--verde-4)}
+.linha li{position:relative;padding:0 0 32px 44px}
+.linha li:last-child{padding-bottom:0}
+.linha li::before{content:"";position:absolute;left:0;top:4px;width:20px;height:20px;border-radius:50%;background:#fff;border:3px solid var(--verde)}
+.linha li.dest::before{background:var(--laranja);border-color:var(--laranja);box-shadow:0 0 0 6px rgba(243,35,1,.15)}
+.linha .tipo{font-size:13px;color:var(--laranja);font-weight:700}
+.linha .curso{font-size:20px;font-weight:800;line-height:1.3;margin:4px 0}
+.linha .inst{font-size:15px;color:var(--verde-3)}
+
+/* Local */
+.local{background:var(--verde);color:var(--branco);overflow:hidden}
+.local .titulo{color:var(--branco)}
+.local .contorno{stroke:var(--laranja);width:460px;height:460px;right:-200px;bottom:-200px}
+.local-grid{display:grid;gap:30px;align-items:center}
+.endereco{font-size:clamp(22px,5vw,30px);line-height:1.35;font-weight:300;margin-bottom:26px}
+.endereco b{font-weight:800}
+.local-foto img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--raio)}
+.local .links{margin-top:0;max-width:460px}
+
+footer{background:var(--verde-2);color:var(--verde-4);padding:44px 0 calc(110px + env(safe-area-inset-bottom));text-align:center;font-size:13px}
+footer img{width:84px;margin:0 auto 16px}
+footer p{margin:4px 0}
+
+/* Botão fixo */
+.fixo{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translate(-50%,160%);z-index:50;display:flex;align-items:center;gap:10px;background:var(--laranja);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:14px 22px;border-radius:999px;box-shadow:0 14px 34px -10px rgba(0,0,0,.45);transition:transform .45s cubic-bezier(.2,.7,.2,1);white-space:nowrap}
+.fixo svg{width:22px;height:22px}
+.fixo.on{transform:translate(-50%,0)}
+.fixo:focus-visible{outline:3px solid var(--verde);outline-offset:3px}
+
+/* Revelação ao rolar */
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .rv.on{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+
+/* ============ DESKTOP ============ */
+@media (min-width:900px){
+  .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:100svh}
+  .hero-foto{height:auto;order:2}
+  .hero-foto::after{background:linear-gradient(90deg,var(--verde) 0%,rgba(30,72,80,0) 30%)}
+  .hero-logo{width:72px;left:auto;right:28px;top:28px}
+  .hero-texto{margin:0;padding:80px 48px 80px max(40px,calc((100vw - 1180px)/2));align-self:center}
+  .hero-texto .wrap{width:100%}
+  .links{max-width:440px}
+  .manifesto{padding:110px 0}
+  .manifesto .contorno{width:620px;height:620px;right:-160px;top:-120px}
+  section{padding:120px 0}
+  .sobre-grid{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:70px}
+  .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .galeria figure{width:380px}
+  .local-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:70px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .js .rv{opacity:1;transform:none}
+  .hero-foto .bg{transform:none}
+}
+</style>
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <path id="star" d="M0 -100 C6 -60 10 -40 19 -33 C30 -30 55 -42 87 -50 C62 -28 45 -14 38 0 C45 14 62 28 87 50 C55 42 30 30 19 33 C10 40 6 60 0 100 C-6 60 -10 40 -19 33 C-30 30 -55 42 -87 50 C-62 28 -45 14 -38 0 C-45 -14 -62 -28 -87 -50 C-55 -42 -30 -30 -19 -33 C-10 -40 -6 -60 0 -100Z"/>
+  </defs>
+</svg>
+
+<!-- ================= TOPO ================= -->
+<header class="hero grao">
+  <div class="hero-foto">
+    <img class="bg" src="assets/fotos/hero.jpg" alt="Italo Nascimento sorrindo, de camisa polo verde do Velta" fetchpriority="high">
+    <img class="hero-logo" src="assets/logo-branco.svg" alt="Velta">
+  </div>
+  <div class="hero-texto">
+    <div class="wrap">
+      <div class="selo rv"><svg viewBox="-110 -110 220 220" aria-hidden="true"><use href="#star"/></svg><span id="registro"></span></div>
+      <h1 class="rv d1" id="nome"></h1>
+      <p class="sub rv d2"><b id="profissao"></b> com foco em atletas amadores. Sócio-proprietário e coordenador de fisioterapia do Velta Centro de Treinamento e Reabilitação · Itapema/SC</p>
+      <nav class="links rv d3" id="links" aria-label="Contato"></nav>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ================= MANIFESTO ================= -->
+  <div class="manifesto grao">
+    <svg class="contorno" viewBox="-110 -110 220 220" aria-hidden="true"><use href="#star"/></svg>
+    <div class="wrap">
+      <blockquote class="rv">Lesão não é linha de chegada. <em>É parte do caminho de volta.</em></blockquote>
+      <p class="rv d1">Para quem treina por paixão, antes ou depois do trabalho, e não quer que a dor decida o próximo treino, a próxima prova ou o próximo jogo.</p>
+      <ul class="mods rv d2" id="mods" aria-label="Modalidades atendidas"></ul>
+    </div>
+  </div>
+
+  <!-- ================= PARA QUEM É ================= -->
+  <section class="praquem" id="para-quem">
+    <div class="wrap">
+      <h2 class="titulo rv">É pra você se…<svg viewBox="-110 -110 220 220" aria-hidden="true"><use href="#star"/></svg></h2>
+      <ul class="praquem-lista">
+        <li class="rv"><b>Sente dor e não quer parar de treinar.</b><span>Joelho, ombro, lombar, tornozelo: a dor apareceu e você quer entender a causa sem largar o esporte.</span></li>
+        <li class="rv d1"><b>Está voltando de uma cirurgia.</b><span>LCA, menisco, tendão de Aquiles, ombro: reabilitação por etapas até voltar a treinar e competir.</span></li>
+        <li class="rv d2"><b>Tem uma lesão que vai e volta.</b><span>Já tratou, melhorou e piorou de novo. Está na hora de olhar para a carga de treino e o movimento como um todo.</span></li>
+        <li class="rv d3"><b>Quer prevenir antes da próxima prova ou temporada.</b><span>Testes de força e movimento para treinar mais e se lesionar menos.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= SOBRE ================= -->
+  <section class="sobre" id="sobre">
+    <div class="wrap sobre-grid">
+      <div class="sobre-foto rv">
+        <img src="assets/fotos/italo-velta.jpg" alt="Italo de braços cruzados em frente ao letreiro do Velta" loading="lazy">
+        <div class="tag"><b id="nome-tag"></b><span id="reg-tag"></span></div>
+      </div>
+      <div class="sobre-texto">
+        <h2 class="titulo rv">Sobre mim<svg viewBox="-110 -110 220 220" aria-hidden="true"><use href="#star"/></svg></h2>
+        <p class="rv">Atleta amador treina no horário que sobra, divide a semana entre trabalho, família e a meta da próxima prova. Quando aparece uma dor, o que mais pesa é a ideia de ter que parar.</p>
+        <p class="rv d1">Sou fisioterapeuta, sócio-proprietário do Velta e coordeno a nossa equipe de fisioterapeutas. Meu trabalho é entender o seu esporte, a sua rotina de treinos e a sua dor, para tratar a lesão com base em evidências e te devolver ao que você ama com segurança, força e confiança.</p>
+        <p class="rv d1">Não olho só para o lugar que dói: analiso a sua carga de treino, o seu movimento e o que a ciência mais atual mostra sobre dor e lesão no esporte. É esse o padrão de cuidado que sigo nos meus atendimentos e que levo para a equipe que coordeno no Velta.</p>
+        <div class="fatos rv d2" id="fatos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EQUIPE ================= -->
+  <section class="equipe" id="equipe">
+    <div class="wrap">
+      <div class="equipe-topo">
+        <h2 class="titulo rv">Minha equipe<svg viewBox="-110 -110 220 220" aria-hidden="true"><use href="#star"/></svg></h2>
+        <p class="intro rv d1">Além de atender, coordeno a equipe de fisioterapeutas do Velta. Trabalhamos lado a lado, com o mesmo cuidado em cada etapa: da avaliação na maca ao retorno ao treino.</p>
+      </div>
+      <figure class="equipe-foto rv d1"><img src="assets/fotos/equipe-velta.jpg" alt="Equipe do Velta reunida no espaço, com Italo ao centro" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <!-- ================= SERVIÇOS ================= -->
+  <section class="servicos grao" id="servicos">
+    <div class="wrap">
+      <h2 class="titulo rv">Como posso te ajudar</h2>
+      <p class="intro rv d1">Atendimento individual, pensado para o seu esporte e para o seu calendário de treinos e provas.</p>
+      <div class="cards" id="cards"></div>
+    </div>
+  </section>
+
+  <!-- ================= DEPOIMENTOS ================= -->
+  <section class="depo" id="depoimentos">
+    <div class="wrap">
+      <h2 class="titulo rv">O que dizem meus pacientes<svg viewBox="-110 -110 220 220" aria-hidden="true"><use href="#star"/></svg></h2>
+      <p class="intro rv d1">Avaliações reais deixadas no Google, com as palavras de cada paciente.</p>
+    </div>
+    <ul class="depo-lista" id="depo" tabindex="0" aria-label="Depoimentos de pacientes"></ul>
+    <p class="depo-dica" aria-hidden="true">Arraste para o lado para ler mais →</p>
+  </section>
+
+  <!-- ================= ESPAÇO ================= -->
+  <section class="espaco" id="espaco">
+    <div class="wrap gal-topo">
+      <div>
+        <h2 class="titulo rv">Onde eu atendo<svg viewBox="-110 -110 220 220" aria-hidden="true"><use href="#star"/></svg></h2>
+        <p class="intro rv d1">Um espaço completo em Meia Praia: sala de avaliação individual, área de macas, área de força e de treino funcional. Você reabilita e já volta a treinar sem trocar de endereço.</p>
+      </div>
+      <div class="gal-nav">
+        <button type="button" id="ant" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <button type="button" id="prox" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+    <div class="galeria" id="galeria" tabindex="0" aria-label="Galeria de fotos do espaço"></div>
+    <div class="pontos" id="pontos" aria-hidden="true"></div>
+  </section>
+
+  <!-- ================= COMO FUNCIONA ================= -->
+  <section class="formacao" id="como">
+    <div class="wrap">
+      <h2 class="titulo rv">Do primeiro dia ao retorno<svg viewBox="-110 -110 220 220" aria-hidden="true"><use href="#star"/></svg></h2>
+      <div class="como-grid">
+        <ol class="linha" id="linha"></ol>
+        <figure class="como-foto rv d1"><img src="assets/fotos/anamnese.jpg" alt="Italo conversando com um atleta de futevôlei na mesa da sala de avaliação" loading="lazy"><figcaption>Toda avaliação começa por uma conversa sobre você e o seu esporte.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PERGUNTAS FREQUENTES ================= -->
+  <section class="faq" id="duvidas">
+    <div class="wrap">
+      <h2 class="titulo rv">Perguntas frequentes<svg viewBox="-110 -110 220 220" aria-hidden="true"><use href="#star"/></svg></h2>
+      <div class="faq-lista" id="faq"></div>
+    </div>
+  </section>
+
+  <!-- ================= LOCAL ================= -->
+  <section class="local grao" id="local">
+    <svg class="contorno" viewBox="-110 -110 220 220" aria-hidden="true"><use href="#star"/></svg>
+    <div class="wrap local-grid">
+      <div>
+        <h2 class="titulo rv">Pronto para voltar ao seu esporte?</h2>
+        <p class="endereco rv d1" id="endereco"></p>
+        <nav class="links rv d2" id="links2" aria-label="Agendar e localização"></nav>
+      </div>
+      <div class="local-foto rv d2">
+        <img src="assets/fotos/fachada-larga.jpg" alt="Fachada do Velta, com placa verde e letreiro laranja, na Rua 236 em Meia Praia" style="object-position:50% 15%" loading="lazy">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/logo-branco.svg" alt="">
+    <p id="rodape"></p>
+    <p id="rodape-end"></p>
+  </div>
+</footer>
+
+<a class="fixo" id="fixo" href="#" target="_blank" rel="noopener" aria-label="Agendar avaliação pelo WhatsApp"></a>
+
+<dialog id="caixa" aria-label="Foto ampliada">
+  <button type="button" id="fechar" aria-label="Fechar">×</button>
+  <img id="caixa-img" src="" alt="">
+  <p id="caixa-txt"></p>
+</dialog>
+
+<script>
+{
+  /* ================================================================
+     EDITE AQUI: todos os dados do site ficam neste bloco.
+     ================================================================ */
+  const DADOS = {
+    nome: "Italo Nascimento",
+    profissao: "Fisioterapeuta",
+    registro: "CREFITO 352407-F",
+    whatsapp: "554792088075", /* Julie, secretária do Velta */
+    mensagemWhats: "Olá, Julie! Vim pelo Instagram do Italo e quero agendar uma avaliação com ele.\n\nModalidade: \nO que estou sentindo: \nHá quanto tempo: \nTenho prova ou jogo marcado? ",
+    horarios: "Segunda a sexta · 6h às 12h e 14h às 18h",
+    instagram: "velta.fisioterapia",
+    endereco: "Rua 236, nº 309, sala 05",
+    bairro: "Meia Praia · Itapema/SC",
+    mapa: "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("Rua 236, 309, Meia Praia, Itapema - SC"),
+
+    fatos: [["Sócio", "Proprietário do Velta"], ["Líder", "Coordenador da equipe de fisioterapeutas"], ["Dor", "Abordagem atual, baseada em neurociência"]],
+
+    modalidades: ["Corrida", "Ciclismo", "Triathlon", "Natação", "Cross training", "Musculação", "Futebol", "Futevôlei", "Beach tennis", "Vôlei", "Tênis", "Jiu-jitsu", "Funcional"],
+
+    servicos: [
+      ["Fisioterapia ortopédica", "Joelho que dói na corrida, ombro que trava no treino, lombar que incomoda no pedal: avaliação completa e tratamento sem te afastar do esporte além do necessário.", "assets/fotos/joelho.jpg", "Italo avaliando o joelho de um atleta de futevôlei na maca", "50% 40%"],
+      ["Reabilitação de lesões", "Entorse, tendinopatia, lesão muscular ou pós-operatório: um caminho por etapas, com critérios claros para voltar a treinar e a competir.", "assets/fotos/conversa.jpg", "Italo conversando com um paciente sobre o plano de reabilitação", "40% 45%"],
+      ["Prevenção e performance", "Testes de força, mobilidade e controle de movimento para achar seus pontos fracos, ajustar a carga e render mais com menos risco de lesão.", "assets/fotos/resultado.jpg", "Italo mostrando no celular os resultados da avaliação para um atleta de futevôlei", "50% 45%"]
+    ],
+
+    galeria: [
+      ["assets/fotos/esp-macas.jpg", "Área das macas"],
+      ["assets/fotos/esp-sala.jpg", "Sala de avaliação individual"],
+      ["assets/fotos/salao-b.jpg", "Área de treino: bora treinar?"],
+      ["assets/fotos/salao-a.jpg", "Condicionamento, com a frase que recebe quem chega"],
+      ["assets/fotos/fachada.jpg", "A fachada: Rua 236, nº 309, Meia Praia"]
+    ],
+
+    /* Depoimentos: texto exato das avaliações no Google */
+    depoimentos: [
+      ["Felipe W.", "Cirurgia do tendão de Aquiles · Pádel", "jun. 2025", "Atendimento sensacional, me recuperei de uma cirurgia do tendão de aquiles com ele. Em menos de 5 meses já estava de volta ao esporte que eu pratico (pádel). Clínica super limpa, ambiente amigável e organizado."],
+      ["Lucas B.", "Pós-operatório de LCA e menisco", "out. 2024", "Eu fiz uma reabilitação pós cirúrgica de LCA (Ligamento Cruzado Anterior) e Sutura do Menisco Medial com o Fisioterapeuta Italo Nascimento. Durante o processo o mesmo demonstrou ser um profissional muito atencioso, extremamente assertivo e claro nas explicações e conduziu o processo com muita responsabilidade e competência. Com certeza o Italo é um profissional a altura do que temos hoje no Brasil falando em Fisioterapia Esportiva."],
+      ["Luna A.", "Recuperação e prevenção de lesões", "mar. 2025", "Treinar com o Ítalo tem sido uma experiência incrível! Sua abordagem precisa fazem toda a diferença na recuperação e prevenção das minhas lesões. Sempre saio das sessões me sentindo melhor, com mais mobilidade e sem dores. Além disso, os exercícios são dinâmicos e a estrutura do espaço é extremamente completa, proporcionando um atendimento de alto nível. Recomendo demaissss!!!"],
+      ["Thaís S.", "Estiramento na panturrilha", "ago. 2025", "Minha experiência com o Ítalo foi excelente desde o primeiro atendimento. Ele foi extremamente atencioso, demonstrando muita paciência para explicar cada etapa do tratamento do meu estiramento na panturrilha. Senti que recebi um cuidado humanizado e profissional, com orientações claras que me ajudaram a entender melhor minha recuperação."],
+      ["Pâmela C.", "Fratura no braço", "jul. 2025", "Sou dentista e quebrei meu braço direito no ano passado (pense o desespero!), o acompanhamento com o Italo foi o diferencial para a minha recuperação completa! Juro que de vez em quando, quando levanto o braço para pegar alguma coisa, agradeço o Italo mentalmente kkkkkkk só sabe o valor disso quem leva um susto desses, fiquei desesperada achando que meu ombro nunca mais ia ser o mesm!"],
+      ["Adriana P.", "Dor de longa data", "mar. 2025", "Atendimento personalizado e com profissional de alto nível , com esclarecimento de diagnósticos, sem palavras para agradecer minha recuperação, depois de 30 anos de sofrimento voltei a vida normal."],
+      ["Paulo R.", "Em tratamento", "mai. 2025", "Desde os primeiros contatos para informações iniciais, passando pela avaliação preliminar até as sessões até agora realizadas, pude contar com toda a atenção ao mesmo tempo dedicada e profissional de toda a equipe e, fundamentalmente, do Ítalo. Apesar de estar no início do tratamento, já constato melhoras."]
+    ],
+
+    /* Perguntas frequentes */
+    faq: [
+      ["Vocês atendem convênio?", "O atendimento é particular. Se você precisar, eu emito recibo para você pedir reembolso ao seu plano de saúde."],
+      ["Preciso de pedido médico para marcar?", "Não. O fisioterapeuta é um profissional de primeiro contato: você pode agendar direto, sem encaminhamento. Se for necessário, eu mesmo solicito exames de imagem."],
+      ["Vou precisar parar de treinar?", "Nem sempre. Sempre que for seguro, a carga é ajustada para você seguir ativo enquanto trata a lesão."],
+      ["Como é a primeira avaliação?", "Ela dura cerca de 1 hora e pode chegar a 1h30, porque é feita com calma. Começa por uma conversa sobre você, seu esporte, sua rotina de treinos e o histórico da dor. Depois vêm os testes de força e movimento e, no fim, eu explico o que encontrei e o plano de tratamento."],
+      ["Quais são os horários de atendimento?", "Segunda a sexta, das 6h às 12h e das 14h às 18h."],
+      ["Quanto custa a avaliação?", "Os valores são passados pelo WhatsApp. A Julie, nossa secretária, te explica tudo e já encontra o melhor horário para você."]
+    ],
+
+    /* Etapas da seção "Do primeiro dia ao retorno" */
+    passos: [
+      ["Passo 1 · Avaliação", "Entender você e o seu esporte", "Histórico, rotina de treinos, provas no calendário e testes de força e movimento para achar a causa da dor.", true],
+      ["Passo 2 · Tratamento", "Um plano feito para a sua modalidade", "Terapia manual quando ajuda, exercício sempre: carga ajustada para você seguir ativo sempre que for seguro.", false],
+      ["Passo 3 · Retorno", "Voltar a treinar com confiança", "Critérios objetivos para liberar o treino, a prova ou o jogo, e orientação para não voltar a se lesionar.", false]
+    ]
+  };
+  /* ================================================================ */
+
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const estrela = '<svg viewBox="-110 -110 220 220" aria-hidden="true"><use href="#star"/></svg>';
+  const ic = {
+    whats: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.2Z"/></svg>',
+    insta: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>',
+    mapa: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>',
+    seta: '<svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>'
+  };
+
+  const whatsUrl = "https://wa.me/" + DADOS.whatsapp.replace(/\D/g, "") + "?text=" + encodeURIComponent(DADOS.mensagemWhats);
+  const insta = "https://instagram.com/" + DADOS.instagram;
+  const btn = ([cls, icone, t, sub, href]) =>
+    `<a class="btn ${cls}" href="${esc(href)}" target="_blank" rel="noopener">${icone}<span>${esc(t)}<small>${esc(sub)}</small></span>${ic.seta}</a>`;
+
+  $("links").innerHTML = [
+    ["principal", ic.whats, "Agendar avaliação", "WhatsApp com a Julie, nossa secretária", whatsUrl],
+    ["vidro", ic.insta, "Instagram da minha clínica", "@" + DADOS.instagram, insta],
+    ["vidro", ic.mapa, "Como chegar", DADOS.bairro, DADOS.mapa]
+  ].map(btn).join("");
+  $("links2").innerHTML = [
+    ["principal", ic.whats, "Agendar avaliação", "WhatsApp com a Julie, nossa secretária", whatsUrl],
+    ["vidro", ic.mapa, "Abrir no mapa", "Google Maps", DADOS.mapa]
+  ].map(btn).join("");
+
+  $("nome").textContent = DADOS.nome;
+  $("profissao").textContent = DADOS.profissao;
+  $("registro").textContent = DADOS.registro;
+  $("nome-tag").textContent = DADOS.nome;
+  $("reg-tag").textContent = DADOS.profissao + " · " + DADOS.registro;
+
+  $("fatos").innerHTML = DADOS.fatos.map(([n, t]) => `<div class="fato"><strong>${esc(n)}</strong><span>${esc(t)}</span></div>`).join("");
+
+  $("cards").innerHTML = DADOS.servicos.map(([t, d, img, alt, pos], i) =>
+    `<article class="card rv d${i + 1}"><figure><img src="${esc(img)}" alt="${esc(alt)}" style="object-position:${esc(pos || "50% 50%")}" loading="lazy"></figure><div><h3>${estrela}${esc(t)}</h3><p>${esc(d)}</p></div></article>`).join("");
+
+  $("galeria").innerHTML = DADOS.galeria.map(([img, leg, pos], i) =>
+    `<figure tabindex="0" data-i="${i}"><img src="${esc(img)}" alt="${esc(leg)}" style="object-position:${esc(pos || "50% 50%")}" loading="lazy"><figcaption>${esc(leg)}</figcaption></figure>`).join("");
+  $("pontos").innerHTML = DADOS.galeria.map(() => "<i></i>").join("");
+
+  $("depo").innerHTML = DADOS.depoimentos.map(([nome, caso, data, txt]) =>
+    `<li class="depo-card rv"><span class="aspas" aria-hidden="true">“</span><div class="estrelas" role="img" aria-label="5 de 5 estrelas">★★★★★</div><span class="caso">${esc(caso)}</span><blockquote>${esc(txt)}</blockquote><div class="autor"><span class="ini" aria-hidden="true">${esc(nome[0])}</span><div><cite>${esc(nome)}</cite><small>Avaliação no Google · ${esc(data)}</small></div></div></li>`).join("");
+
+  $("faq").innerHTML = DADOS.faq.map(([q, r], i) =>
+    `<details class="rv"${i === 0 ? " open" : ""}><summary>${esc(q)}</summary><p>${esc(r)}</p></details>`).join("") +
+    `<a class="faq-cta" href="${esc(whatsUrl)}" target="_blank" rel="noopener">Ficou alguma dúvida? Fale com a Julie no WhatsApp →</a>`;
+
+  $("mods").innerHTML = DADOS.modalidades.map(m => `<li>${esc(m)}</li>`).join("");
+
+  $("linha").innerHTML = DADOS.passos.map(([tipo, curso, inst, dest]) =>
+    `<li class="rv ${dest ? "dest" : ""}"><div class="tipo">${esc(tipo)}</div><div class="curso">${esc(curso)}</div><div class="inst">${esc(inst)}</div></li>`).join("");
+
+  $("endereco").innerHTML = `<b>${esc(DADOS.endereco)}</b><br>${esc(DADOS.bairro)}<span class="horario">${esc(DADOS.horarios)}</span>`;
+  $("rodape").textContent = "© " + new Date().getFullYear() + " " + DADOS.nome + " · " + DADOS.registro;
+  $("rodape-end").textContent = "Velta Centro de Treinamento e Reabilitação · " + DADOS.endereco + " · " + DADOS.bairro;
+
+  const fixo = $("fixo");
+  fixo.href = whatsUrl;
+  fixo.innerHTML = ic.whats + "Agendar avaliação";
+
+  /* --- galeria: botões, setas do teclado e pontos --- */
+  const gal = $("galeria"), figs = [...gal.children], pts = [...$("pontos").children];
+  let atual = 0;
+  const ir = i => {
+    atual = Math.max(0, Math.min(figs.length - 1, i));
+    const f = figs[atual];
+    gal.scrollTo({left: f.offsetLeft - (gal.clientWidth - f.clientWidth) / 2, behavior: "smooth"});
+  };
+  $("ant").addEventListener("click", () => ir(atual - 1));
+  $("prox").addEventListener("click", () => ir(atual + 1));
+  gal.addEventListener("keydown", e => {
+    if (e.key === "ArrowRight") { e.preventDefault(); ir(atual + 1); }
+    if (e.key === "ArrowLeft") { e.preventDefault(); ir(atual - 1); }
+  });
+  const obsGal = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { atual = +e.target.dataset.i; pts.forEach((p, k) => p.classList.toggle("on", k === atual)); }
+  }), {root: gal, threshold: .6});
+  figs.forEach(f => obsGal.observe(f));
+  if (pts[0]) pts[0].classList.add("on");
+
+  /* --- foto ampliada --- */
+  const caixa = $("caixa");
+  const abrir = f => {
+    const [img, leg] = DADOS.galeria[+f.dataset.i];
+    $("caixa-img").src = img; $("caixa-img").alt = leg; $("caixa-txt").textContent = leg;
+    if (caixa.showModal) caixa.showModal();
+  };
+  figs.forEach(f => {
+    f.addEventListener("click", () => abrir(f));
+    f.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); abrir(f); } });
+  });
+  $("fechar").addEventListener("click", () => caixa.close());
+  caixa.addEventListener("click", e => { if (e.target === caixa) caixa.close(); });
+
+  /* --- animações ao rolar --- */
+  const obsRv = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add("on"); obsRv.unobserve(e.target); }
+  }), {threshold: .12, rootMargin: "0px 0px -30px 0px"});
+  document.querySelectorAll(".rv").forEach(el => obsRv.observe(el));
+
+  /* --- botão fixo aparece depois dos botões do topo --- */
+  const obsFixo = new IntersectionObserver(([e]) => {
+    fixo.classList.toggle("on", !e.isIntersecting && e.boundingClientRect.top < 0);
+  });
+  obsFixo.observe($("links"));
+}
+</script>
+</body>
+</html>
