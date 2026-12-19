@@ -105,9 +105,13 @@ section{padding:80px 0}
 .card p{color:var(--verde-4);font-size:15px;margin:10px 0 0}
 
 .equipe{background:#fff}
-.equipe-foto{margin:0}
-.equipe-foto img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:52% 60%;border-radius:var(--raio)}
-@media (min-width:900px){.equipe-topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:end;margin-bottom:8px}.equipe-foto img{aspect-ratio:2/1;object-position:50% 55%}}
+.pessoas{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.pessoas li{background:var(--branco);border-radius:var(--raio);overflow:hidden}
+.pessoas img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 22%}
+.pessoas div{padding:14px 16px 16px}
+.pessoas b{display:block;color:var(--verde);font-size:15.5px;line-height:1.3}
+.pessoas span{display:block;color:var(--verde-3);font-size:13px;line-height:1.4;margin-top:4px}
+@media (min-width:900px){.equipe-topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}.pessoas{gap:18px}}
 .praquem{background:var(--branco)}
 .praquem-lista{list-style:none;margin:0;padding:0;display:grid;gap:12px}
 .praquem-lista li{background:#fff;border-radius:var(--raio);padding:20px 22px 20px 58px;position:relative}
@@ -312,10 +316,15 @@ footer p{margin:4px 0}
   <section class="equipe" id="equipe">
     <div class="wrap">
       <div class="equipe-topo">
-        <h2 class="titulo rv">Minha equipe<svg viewBox="-110 -110 220 220" aria-hidden="true"><use href="#star"/></svg></h2>
-        <p class="intro rv d1">Além de atender, coordeno a equipe de fisioterapeutas do Velta. Trabalhamos lado a lado, com o mesmo cuidado em cada etapa: da avaliação na maca ao retorno ao treino.</p>
+        <div>
+          <h2 class="titulo rv">Minha equipe<svg viewBox="-110 -110 220 220" aria-hidden="true"><use href="#star"/></svg></h2>
+          <p class="intro rv d1">Além de atender, coordeno a equipe de fisioterapeutas do Velta. Trabalhamos lado a lado, com o mesmo cuidado em cada etapa: da avaliação na maca ao retorno ao treino.</p>
+        </div>
+      <ul class="pessoas rv d1" aria-label="Equipe de fisioterapia do Velta">
+        <li><img src="assets/fotos/equipe-1.jpg" alt="Pedro, fisioterapeuta do Velta, de camisa polo verde" loading="lazy"><div><b>Pedro</b><span>Fisioterapeuta</span></div></li>
+        <li><img src="assets/fotos/equipe-2.jpg" alt="Larissa, estagiária de fisioterapia do Velta, de camisa polo verde" loading="lazy"><div><b>Larissa</b><span>Estagiária de fisioterapia</span></div></li>
+      </ul>
       </div>
-      <figure class="equipe-foto rv d1"><img src="assets/fotos/equipe-velta.jpg" alt="Equipe do Velta reunida no espaço, com Italo ao centro" loading="lazy"></figure>
     </div>
   </section>
 
