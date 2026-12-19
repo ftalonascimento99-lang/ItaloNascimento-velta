@@ -72,6 +72,79 @@ p{margin:0 0 14px}
 .mods{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px;max-width:640px}
 .mods li{border:1.5px solid rgba(255,255,255,.55);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:700;color:#fff;background:rgba(255,255,255,.08)}
 
+
+/* ============ SEMÁFORO DA DOR ============ */
+.semaforo{background:var(--branco)}
+.sem-caixa{margin-top:30px;background:#fff;border-radius:28px;padding:26px 22px 28px;box-shadow:0 20px 50px -34px rgba(30,72,80,.5);display:grid;gap:26px}
+.sem-pergunta{font-weight:800;font-size:18px;color:var(--verde);margin:0 0 18px}
+.sem-num{display:flex;align-items:baseline;gap:10px}
+.sem-num output{font-size:84px;font-weight:900;line-height:.9;letter-spacing:-.04em;color:var(--cor,#2e9d5b);transition:color .3s}
+.sem-num span{font-size:15px;color:var(--verde-3)}
+.sem-faixa{position:relative;margin-top:22px}
+.sem-faixa input{-webkit-appearance:none;appearance:none;width:100%;height:14px;border-radius:999px;background:linear-gradient(90deg,#2e9d5b 0 27%,#e8a317 27% 55%,var(--laranja) 55%);outline:none;margin:0}
+.sem-faixa input::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;border-radius:50%;background:#fff;border:4px solid var(--verde);box-shadow:0 6px 16px -4px rgba(0,0,0,.35);cursor:grab}
+.sem-faixa input::-moz-range-thumb{width:28px;height:28px;border-radius:50%;background:#fff;border:4px solid var(--verde);cursor:grab}
+.sem-faixa input:focus-visible{outline:3px solid var(--rosa);outline-offset:6px}
+.sem-marcas{display:flex;justify-content:space-between;font-size:12px;color:var(--verde-3);margin-top:10px;padding:0 4px}
+.sem-luzes{display:flex;gap:10px;margin-bottom:14px}
+.sem-luzes i{width:18px;height:18px;border-radius:50%;background:#e3e8e9;transition:background .3s,box-shadow .3s}
+.sem-luzes i.on{background:var(--cor);box-shadow:0 0 0 5px color-mix(in srgb,var(--cor) 22%,transparent)}
+.sem-res h3{font-size:24px;color:var(--cor);margin:0 0 8px;transition:color .3s}
+.sem-res p{color:var(--verde-3);font-size:16px;margin:0 0 18px}
+.sem-res .btn{display:inline-flex;min-height:52px;background:var(--verde);color:var(--branco);font-size:15px}
+.sem-res .sem-nota{font-size:12.5px;color:var(--verde-3);margin:20px 0 0;opacity:.9}
+@media (min-width:900px){.sem-caixa{grid-template-columns:1fr 1fr;gap:56px;padding:44px 48px;align-items:center}}
+
+/* ============ MITO OU VERDADE ============ */
+.mitos{background:var(--verde-2);color:var(--branco)}
+.mitos .titulo{color:var(--branco)}
+.mitos .intro{color:var(--verde-4)}
+.placar{display:flex;align-items:center;gap:14px;margin:26px 0 0;font-size:14px;color:var(--verde-4)}
+.placar .barra{flex:1;max-width:260px;height:8px;border-radius:8px;background:rgba(242,242,242,.12);overflow:hidden}
+.placar .barra i{display:block;height:100%;width:0;background:var(--laranja);transition:width .5s}
+.placar b{color:var(--branco)}
+.mito-grid{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:14px}
+.mito{perspective:1200px}
+.mito-in{position:relative;display:grid;transition:transform .7s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+.mito.virado .mito-in{transform:rotateY(180deg)}
+.mito .face{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;padding:24px 22px;display:flex;flex-direction:column;gap:14px;min-height:230px}
+.mito .frente{background:rgba(242,242,242,.06);border:1.5px solid rgba(242,242,242,.16)}
+.mito .verso{transform:rotateY(180deg);background:var(--branco);color:var(--verde)}
+.mito .n{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--rosa)}
+.mito .frase{font-size:20px;font-weight:800;line-height:1.3;flex:1}
+.mito .escolha{display:flex;gap:10px}
+.mito .escolha button{flex:1;font:inherit;font-weight:800;font-size:15px;border-radius:14px;padding:12px;cursor:pointer;border:1.5px solid rgba(242,242,242,.35);background:transparent;color:var(--branco);transition:background .2s,transform .15s}
+.mito .escolha button:hover{background:rgba(242,242,242,.1)}
+.mito .escolha button:active{transform:scale(.96)}
+.mito .escolha button:focus-visible{outline:3px solid var(--rosa);outline-offset:2px}
+.mito .selo-r{align-self:flex-start;font-size:13px;font-weight:800;border-radius:999px;padding:6px 12px;color:#fff}
+.mito .selo-r.certo{background:#2e9d5b}.mito .selo-r.errado{background:var(--laranja)}
+.mito .verso b{font-size:22px;line-height:1.2}
+.mito .verso p{margin:0;color:var(--verde-3);font-size:15px;flex:1}
+.mito .verso button{align-self:flex-start;font:inherit;font-size:13px;font-weight:700;background:none;border:0;color:var(--verde);text-decoration:underline;text-decoration-color:var(--laranja);text-underline-offset:4px;cursor:pointer;padding:0}
+.mitos-fim{margin-top:22px;font-size:12.5px;color:var(--verde-4)}
+@media (min-width:700px){.mito-grid{grid-template-columns:1fr 1fr}}
+@media (min-width:1000px){.mito-grid{grid-template-columns:repeat(3,1fr);gap:18px}}
+
+/* ============ DEPOIMENTOS EM PILHA ============ */
+.deck{display:grid;width:min(100% - 40px,540px);margin:34px auto 0;touch-action:pan-y;user-select:none}
+.deck .depo-card{grid-area:1/1;width:auto;margin:0;transition:transform .45s cubic-bezier(.2,.7,.2,1),opacity .35s;will-change:transform;cursor:grab;box-shadow:0 18px 40px -26px rgba(30,72,80,.6);background:#fff;border:1px solid #e3e8e9}
+.deck .depo-card.arrasta{transition:none;cursor:grabbing}
+.deck-nav{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:26px}
+.deck-nav button{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--verde);background:#fff;color:var(--verde);display:grid;place-items:center;cursor:pointer;transition:background .2s,color .2s}
+.deck-nav button:hover{background:var(--verde);color:#fff}
+.deck-nav button:focus-visible{outline:3px solid var(--laranja);outline-offset:3px}
+.deck-nav svg{width:22px;height:22px}
+.deck-nav output{font-size:14px;color:var(--verde-3);min-width:64px;text-align:center;font-weight:700}
+
+/* ============ COMPARTILHAR ============ */
+.indicar{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font:inherit;font-weight:700;font-size:15px;color:var(--branco);background:transparent;border:1.5px dashed rgba(242,242,242,.45);border-radius:16px;padding:12px 18px;cursor:pointer;transition:background .2s}
+.indicar:hover{background:rgba(242,242,242,.08)}
+.indicar svg{width:20px;height:20px}
+.aviso{position:fixed;left:50%;top:20px;transform:translate(-50%,-140%);background:var(--verde);color:#fff;font-weight:700;font-size:14px;padding:12px 18px;border-radius:14px;z-index:90;transition:transform .35s;box-shadow:0 14px 30px -14px rgba(0,0,0,.5)}
+.aviso.on{transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){.mito-in,.deck .depo-card{transition:none}}
+
 /* ============ SEÇÕES ============ */
 section{padding:80px 0}
 .titulo{display:flex;align-items:center;gap:10px;font-size:clamp(30px,7vw,48px);line-height:1.06;color:var(--laranja);margin-bottom:28px}
@@ -383,14 +456,40 @@ footer p{margin:4px 0}
     </div>
   </section>
 
+  <!-- ================= SEMÁFORO DA DOR ================= -->
+  <section class="semaforo" id="semaforo">
+    <div class="wrap">
+      <h2 class="titulo rv">Posso treinar com dor?<svg viewBox="-110 -110 220 220" aria-hidden="true"><use href="#star"/></svg></h2>
+      <p class="intro rv d1">A pergunta que mais escuto. Arraste a barra e veja o que a sua dor está dizendo sobre a carga de treino.</p>
+      <div class="sem-caixa rv d1">
+        <div>
+          <p class="sem-pergunta"><label for="dor">Quanto dói durante ou depois do treino?</label></p>
+          <div class="sem-num"><output id="dor-num" for="dor">3</output><span>de 10</span></div>
+          <div class="sem-faixa">
+            <input type="range" id="dor" min="0" max="10" step="1" value="3" aria-describedby="sem-titulo">
+            <div class="sem-marcas" aria-hidden="true"><span>0 · sem dor</span><span>5</span><span>10 · insuportável</span></div>
+          </div>
+        </div>
+        <div class="sem-res" aria-live="polite">
+          <div class="sem-luzes" aria-hidden="true"><i></i><i></i><i></i></div>
+          <h3 id="sem-titulo"></h3>
+          <p id="sem-texto"></p>
+          <a class="btn" id="sem-whats" href="#" target="_blank" rel="noopener"></a>
+          <p class="sem-nota">Baseado no modelo de monitoramento da dor usado na reabilitação esportiva. É uma orientação geral e não substitui a avaliação.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ================= DEPOIMENTOS ================= -->
   <section class="depo" id="depoimentos">
     <div class="wrap">
       <h2 class="titulo rv">O que dizem meus pacientes<svg viewBox="-110 -110 220 220" aria-hidden="true"><use href="#star"/></svg></h2>
       <p class="intro rv d1">Avaliações reais deixadas no Google, com as palavras de cada paciente.</p>
     </div>
-    <ul class="depo-lista" id="depo" tabindex="0" aria-label="Depoimentos de pacientes"></ul>
-    <p class="depo-dica" aria-hidden="true">Arraste para o lado para ler mais →</p>
+    <ul class="deck" id="depo" tabindex="0" aria-roledescription="pilha de cartões" aria-label="Depoimentos de pacientes. Use as setas para passar."></ul>
+    <div class="deck-nav"><button type="button" id="d-ant" aria-label="Depoimento anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 6l-6 6 6 6"/></svg></button><output id="d-conta" aria-live="polite"></output><button type="button" id="d-prox" aria-label="Próximo depoimento"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 6l6 6-6 6"/></svg></button></div>
+    <p class="depo-dica" aria-hidden="true">Arraste o cartão para o lado ou use as setas</p>
   </section>
 
   <!-- ================= ESPAÇO ================= -->
@@ -421,6 +520,17 @@ footer p{margin:4px 0}
   </section>
 
   <!-- ================= PERGUNTAS FREQUENTES ================= -->
+  <!-- ================= MITO OU VERDADE ================= -->
+  <section class="mitos grao" id="mitos">
+    <div class="wrap">
+      <h2 class="titulo rv">Mito ou verdade?<svg viewBox="-110 -110 220 220" aria-hidden="true"><use href="#star"/></svg></h2>
+      <p class="intro rv d1">Todo atleta já ouviu alguma dessas no vestiário. Escolha a sua resposta e vire o cartão para ver o que a ciência diz.</p>
+      <div class="placar" aria-live="polite"><span id="placar-txt">0 de 6 respondidas</span><div class="barra"><i id="placar-barra"></i></div></div>
+      <ul class="mito-grid" id="mito-grid"></ul>
+      <p class="mitos-fim">Informação geral, baseada em evidências. Cada caso precisa de avaliação.</p>
+    </div>
+  </section>
+
   <section class="faq" id="duvidas">
     <div class="wrap">
       <h2 class="titulo rv">Perguntas frequentes<svg viewBox="-110 -110 220 220" aria-hidden="true"><use href="#star"/></svg></h2>
@@ -436,6 +546,7 @@ footer p{margin:4px 0}
         <h2 class="titulo rv">Pronto para voltar ao seu esporte?</h2>
         <p class="endereco rv d1" id="endereco"></p>
         <nav class="links rv d2" id="links2" aria-label="Agendar e localização"></nav>
+        <button type="button" class="indicar rv d2" id="indicar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>Indicar para um amigo que vive lesionado</button>
       </div>
       <div class="local-foto rv d2">
         <img src="assets/fotos/fachada-larga.jpg" alt="Fachada do Velta, com placa verde e letreiro laranja, na Rua 236 em Meia Praia" style="object-position:50% 15%" loading="lazy">
@@ -618,6 +729,108 @@ footer p{margin:4px 0}
   });
   $("fechar").addEventListener("click", () => caixa.close());
   caixa.addEventListener("click", e => { if (e.target === caixa) caixa.close(); });
+
+
+  /* --- semáforo da dor --- */
+  const zonas = [
+    [2, "#2e9d5b", "Zona verde: pode seguir", "Dor leve costuma ser aceitável durante o treino. Siga treinando e repare em como você acorda no dia seguinte."],
+    [5, "#e8a317", "Zona amarela: atenção", "Pode ser aceitável se a dor voltar ao normal até a manhã seguinte. Se não voltar, ou se aumentar a cada treino, é hora de ajustar a carga e fazer uma avaliação."],
+    [10, "#F32301", "Zona vermelha: a carga passou do ponto", "Reduza o treino e procure uma avaliação para entender a causa antes que a lesão piore ou te tire do esporte."]
+  ];
+  const dor = $("dor"), luzes = [...document.querySelectorAll(".sem-luzes i")], semCaixa = document.querySelector(".sem-caixa");
+  const semaforo = () => {
+    const v = +dor.value, z = zonas.findIndex(([max]) => v <= max), [, cor, tit, txt] = zonas[z];
+    semCaixa.style.setProperty("--cor", cor);
+    $("dor-num").textContent = v; $("dor-num").style.setProperty("--cor", cor);
+    luzes.forEach((l, i) => l.classList.toggle("on", i === z));
+    $("sem-titulo").textContent = tit; $("sem-texto").textContent = txt;
+    const msg = `Olá, Julie! Vim pelo site do Italo e quero agendar uma avaliação.\n\nMinha dor no treino está em ${v} de 10.\nModalidade: \nOnde dói: \nHá quanto tempo: `;
+    $("sem-whats").href = "https://wa.me/" + DADOS.whatsapp + "?text=" + encodeURIComponent(msg);
+    $("sem-whats").innerHTML = ic.whats + (z === 0 ? "Quero prevenir lesões" : "Quero uma avaliação");
+  };
+  dor.addEventListener("input", semaforo); semaforo();
+
+  /* --- mito ou verdade --- */
+  const mitos = [
+    ["Se dói, tenho que parar de treinar.", false, "Na maioria das lesões dá para ajustar a carga e seguir ativo. Parar tudo costuma deixar o corpo menos preparado para a volta."],
+    ["A ressonância mostra exatamente a causa da minha dor.", false, "Muitas alterações nos exames aparecem também em pessoas sem dor nenhuma. O exame ajuda, mas quem dá o contexto é a avaliação completa."],
+    ["Tendinite se trata com repouso.", false, "Tendões respondem à carga. O tratamento com mais evidência é o exercício progressivo, com a dosagem ajustada à dor."],
+    ["Treino de força ajuda a prevenir lesões.", true, "O fortalecimento é uma das estratégias com melhor evidência para reduzir o risco de lesão no esporte."],
+    ["Dor é sempre sinal de que algo está machucado.", false, "A dor é um alarme do corpo e sofre influência do sono, do estresse e do medo. Nem toda dor significa dano no tecido."],
+    ["Aumentar o treino de uma vez aumenta o risco de lesão.", true, "Saltos bruscos de volume ou intensidade estão entre as causas mais comuns de lesão em atletas amadores. Progrida aos poucos."]
+  ];
+  const resp = new Array(mitos.length).fill(null);
+  $("mito-grid").innerHTML = mitos.map(([f], i) => `<li class="mito rv" data-i="${i}"><div class="mito-in"><div class="face frente"><span class="n">${String(i + 1).padStart(2, "0")} de ${String(mitos.length).padStart(2, "0")}</span><span class="frase">${esc(f)}</span><div class="escolha"><button type="button" data-r="0">Mito</button><button type="button" data-r="1">Verdade</button></div></div><div class="face verso" aria-hidden="true"><span class="selo-r"></span><b></b><p>${esc(mitos[i][2])}</p><button type="button" class="de-novo">Responder de novo</button></div></div></li>`).join("");
+  const placar = () => {
+    const feitas = resp.filter(r => r !== null).length, certas = resp.filter(r => r === true).length;
+    $("placar-barra").style.width = (feitas / mitos.length * 100) + "%";
+    $("placar-txt").innerHTML = feitas < mitos.length ? `${feitas} de ${mitos.length} respondidas` : `Você acertou <b>${certas} de ${mitos.length}</b>. ${certas >= 5 ? "Mandou bem!" : "Agora você sabe mais que muita gente no vestiário."}`;
+  };
+  $("mito-grid").addEventListener("click", e => {
+    const li = e.target.closest(".mito"); if (!li) return;
+    const i = +li.dataset.i, frente = li.querySelector(".frente"), verso = li.querySelector(".verso");
+    const b = e.target.closest("button[data-r]");
+    if (b) {
+      const ok = (b.dataset.r === "1") === mitos[i][1]; resp[i] = ok;
+      const selo = verso.querySelector(".selo-r");
+      selo.textContent = ok ? "Você acertou" : "Não foi dessa vez"; selo.className = "selo-r " + (ok ? "certo" : "errado");
+      verso.querySelector("b").textContent = mitos[i][1] ? "É verdade." : "É mito.";
+      li.classList.add("virado"); frente.setAttribute("aria-hidden", "true"); verso.removeAttribute("aria-hidden");
+      frente.querySelectorAll("button").forEach(x => x.tabIndex = -1);
+      setTimeout(() => verso.querySelector(".de-novo").focus({preventScroll: true}), 350);
+      placar();
+    } else if (e.target.closest(".de-novo")) {
+      resp[i] = null; li.classList.remove("virado"); verso.setAttribute("aria-hidden", "true"); frente.removeAttribute("aria-hidden");
+      frente.querySelectorAll("button").forEach(x => x.tabIndex = 0); frente.querySelector("button").focus({preventScroll: true});
+      placar();
+    }
+  });
+  document.querySelectorAll(".mito .verso button").forEach(x => x.tabIndex = -1);
+  $("mito-grid").addEventListener("transitionend", e => { if (e.target.classList.contains("mito-in")) { const li = e.target.closest(".mito"); li.querySelectorAll(".verso button").forEach(x => x.tabIndex = li.classList.contains("virado") ? 0 : -1); } });
+  placar();
+
+  /* --- depoimentos em pilha --- */
+  const deck = $("depo"), cartas = [...deck.children], N = cartas.length;
+  let topo = 0;
+  cartas.forEach(c => c.classList.remove("rv"));
+  const arruma = (fora = null, lado = 1) => {
+    cartas.forEach((c, i) => {
+      const d = (i - topo + N) % N;
+      c.style.zIndex = N - d;
+      c.setAttribute("aria-hidden", d !== 0);
+      if (c === fora) { c.style.transform = `translateX(${lado * 120}%) rotate(${lado * 18}deg)`; c.style.opacity = 0; setTimeout(() => { c.style.transition = "none"; arrumaUm(c); c.offsetWidth; c.style.transition = ""; }, 380); return; }
+      arrumaUm(c);
+    });
+    $("d-conta").textContent = `${topo + 1} / ${N}`;
+  };
+  const arrumaUm = (c) => {
+    const d = (cartas.indexOf(c) - topo + N) % N;
+    const pos = [[0, 1, 0], [16, .95, 2.5], [30, .9, -2.5]][d];
+    c.style.transform = pos ? `translateY(${pos[0]}px) scale(${pos[1]}) rotate(${pos[2]}deg)` : "translateY(40px) scale(.86)";
+    c.style.opacity = d < 3 ? 1 : 0;
+  };
+  const passa = (dir) => { const atual = cartas[topo]; topo = (topo + dir + N) % N; arruma(dir > 0 ? atual : null, dir > 0 ? -1 : 1); };
+  $("d-prox").addEventListener("click", () => passa(1));
+  $("d-ant").addEventListener("click", () => passa(-1));
+  deck.addEventListener("keydown", e => { if (e.key === "ArrowRight") { e.preventDefault(); passa(1); } if (e.key === "ArrowLeft") { e.preventDefault(); passa(-1); } });
+  let arr = null;
+  deck.addEventListener("pointerdown", e => { const c = e.target.closest(".depo-card"); if (c !== cartas[topo]) return; arr = {x: e.clientX, y: e.clientY, c, dx: 0}; c.classList.add("arrasta"); c.setPointerCapture(e.pointerId); });
+  deck.addEventListener("pointermove", e => { if (!arr) return; arr.dx = e.clientX - arr.x; arr.c.style.transform = `translateX(${arr.dx}px) rotate(${arr.dx / 18}deg)`; });
+  const solta = () => { if (!arr) return; const {c, dx} = arr; arr = null; c.classList.remove("arrasta");
+    if (Math.abs(dx) > 90) { topo = (topo + 1) % N; arruma(c, dx > 0 ? 1 : -1); } else arrumaUm(c); };
+  deck.addEventListener("pointerup", solta); deck.addEventListener("pointercancel", solta);
+  arruma();
+
+  /* --- indicar para um amigo --- */
+  $("indicar").addEventListener("click", async () => {
+    const dados = {title: document.title, text: "Conhece alguém que vive lesionado? Esse é o fisio que eu indico:", url: location.href};
+    try {
+      if (navigator.share) { await navigator.share(dados); return; }
+      await navigator.clipboard.writeText(location.href);
+      const a = document.createElement("div"); a.className = "aviso"; a.textContent = "Link copiado. É só colar na conversa!"; document.body.appendChild(a);
+      requestAnimationFrame(() => a.classList.add("on")); setTimeout(() => { a.classList.remove("on"); setTimeout(() => a.remove(), 400); }, 2400);
+    } catch (e) {}
+  });
 
   /* --- animações ao rolar --- */
   const obsRv = new IntersectionObserver(es => es.forEach(e => {
