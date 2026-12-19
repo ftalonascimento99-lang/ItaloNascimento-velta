@@ -85,6 +85,17 @@ section{padding:80px 0}
 .sobre-foto .tag{position:absolute;left:16px;bottom:16px;background:var(--verde);color:var(--branco);border-radius:14px;padding:10px 14px;font-size:13px;line-height:1.35}
 .sobre-foto .tag b{display:block;font-size:15px}
 .sobre-texto p{font-size:17px}
+.historia{background:#fff;padding:72px 0}
+.hist-frase{margin:22px 0 30px;padding-left:18px;border-left:4px solid var(--laranja);font-style:italic;font-weight:300;font-size:clamp(21px,4.6vw,30px);line-height:1.35;color:var(--verde);max-width:30ch}
+.hist-grid{display:grid;gap:30px}
+.hist-texto p{font-size:17px;color:var(--verde-3);margin:0 0 16px;max-width:60ch}
+.hist-lado{display:grid;gap:22px;background:var(--branco);border-radius:var(--raio);padding:24px 22px;align-self:start}
+.hist-rot{display:block;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--laranja);margin-bottom:10px}
+.hist-chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.hist-chips li{font-size:14px;font-weight:700;color:var(--verde);background:#fff;border:1.5px solid var(--verde-4);border-radius:999px;padding:6px 13px}
+.hist-chips li.forte{background:var(--verde);border-color:var(--verde);color:var(--branco)}
+.hist-lado p{margin:0;font-size:15px;color:var(--verde-3)}
+@media (min-width:900px){.historia{padding:110px 0}.hist-grid{grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:60px}}
 .fatos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:26px}
 .fato{background:#fff;border-radius:16px;padding:16px 14px}
 .fato strong{display:block;font-size:26px;line-height:1;color:var(--laranja)}
@@ -311,6 +322,27 @@ footer p{margin:4px 0}
         <p class="rv d1">Sou fisioterapeuta, sócio-proprietário do Velta e coordeno a nossa equipe de fisioterapeutas. Meu trabalho é entender o seu esporte, a sua rotina de treinos e a sua dor, para tratar a lesão com base em evidências e te devolver ao que você ama com segurança, força e confiança.</p>
         <p class="rv d1">Não olho só para o lugar que dói: analiso a sua carga de treino, o seu movimento e o que a ciência mais atual mostra sobre dor e lesão no esporte. É esse o padrão de cuidado que sigo nos meus atendimentos e que levo para a equipe que coordeno no Velta.</p>
         <div class="fatos rv d2" id="fatos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MINHA HISTÓRIA ================= -->
+  <section class="historia" id="historia">
+    <div class="wrap">
+      <h2 class="titulo rv">Minha história com o esporte<svg viewBox="-110 -110 220 220" aria-hidden="true"><use href="#star"/></svg></h2>
+      <blockquote class="hist-frase rv d1">“Quero que você saia da sessão sabendo o que tem e o que precisa fazer para melhorar.”</blockquote>
+      <div class="hist-grid">
+        <div class="hist-texto">
+          <p class="rv">O futebol está comigo desde criança. Já sonhei em ser jogador profissional. Não virou profissão, mas nunca saiu da minha vida. Hoje divido a semana entre a bola e o futevôlei, os dois que levo a sério, e ainda corro, jogo beach tennis e pádel com a galera.</p>
+          <p class="rv d1">Também já estive do outro lado da maca: pubalgia, lesão muscular, entorse de joelho e de tornozelo. Foi assim que entendi que reabilitar não é só recuperar o físico. Confiança, motivação e cabeça no lugar pesam tanto quanto força e mobilidade, e é isso que trabalho com cada paciente.</p>
+          <p class="rv d1">Escolhi a fisioterapia para ficar perto do esporte, e desde 2019 vivo o dia a dia de uma clínica esportiva. No atendimento sou alto-astral, mas muito direto: só proponho o que tem evidência de funcionar, não te faço pagar por algo que talvez nem funcione e falo a verdade, mesmo quando ela é difícil de ouvir.</p>
+          <p class="rv d1">Já recebi uma paciente que chegou chorando depois de ouvir, consulta após consulta, que a dor no joelho era culpa do peso. O peso é um dos fatores, não o único. Olhamos para tudo, inclusive para a confiança dela, e resolvemos o problema.</p>
+        </div>
+        <div class="hist-lado rv d2">
+          <div><span class="hist-rot">Os esportes da minha vida</span><ul class="hist-chips"><li class="forte">Futebol</li><li class="forte">Futevôlei</li><li>Corrida</li><li>Beach tennis</li><li>Pádel</li></ul></div>
+          <div><span class="hist-rot">Lesões que já vivi na pele</span><ul class="hist-chips"><li>Pubalgia</li><li>Lesão muscular</li><li>Entorse de joelho</li><li>Entorse de tornozelo</li></ul></div>
+          <div><span class="hist-rot">Fora da clínica</span><p>Bola, futevôlei, treino, estudo, videogame e livros de gestão, finanças e desenvolvimento pessoal.</p></div>
+        </div>
       </div>
     </div>
   </section>
