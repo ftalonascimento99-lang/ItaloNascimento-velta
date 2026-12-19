@@ -95,6 +95,11 @@ section{padding:80px 0}
 .hist-chips li{font-size:14px;font-weight:700;color:var(--verde);background:#fff;border:1.5px solid var(--verde-4);border-radius:999px;padding:6px 13px}
 .hist-chips li.forte{background:var(--verde);border-color:var(--verde);color:var(--branco)}
 .hist-lado p{margin:0;font-size:15px;color:var(--verde-3)}
+.hist-fotos{list-style:none;margin:36px -20px 0;padding:0 20px 4px;display:grid;grid-auto-flow:column;grid-auto-columns:64%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;scrollbar-width:none}.hist-fotos::-webkit-scrollbar{display:none}.hist-fotos li{scroll-snap-align:start}
+.hist-fotos li{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:3/4.2}
+.hist-fotos img{width:100%;height:100%;object-fit:cover}
+.hist-fotos span{position:absolute;left:10px;right:auto;bottom:10px;background:rgba(30,72,80,.88);color:var(--branco);font-size:13px;font-weight:700;line-height:1.3;border-radius:10px;padding:6px 8px}
+@media (min-width:900px){.hist-fotos{grid-auto-flow:row;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible;margin:48px 0 0;padding:0;gap:18px}.hist-fotos li{border-radius:var(--raio)}.hist-fotos span{left:14px;right:auto;bottom:14px;font-size:13.5px;padding:7px 12px}}
 @media (min-width:900px){.historia{padding:110px 0}.hist-grid{grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:60px}}
 .fatos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:26px}
 .fato{background:#fff;border-radius:16px;padding:16px 14px}
@@ -344,6 +349,11 @@ footer p{margin:4px 0}
           <div><span class="hist-rot">Fora da clínica</span><p>Bola, futevôlei, treino, estudo, videogame e livros de gestão, finanças e desenvolvimento pessoal.</p></div>
         </div>
       </div>
+      <ul class="hist-fotos rv" aria-label="Fotos do Italo no esporte">
+        <li><img src="assets/fotos/italo-futevolei.jpg" alt="Italo dominando a bola em um jogo de futevôlei na praia" loading="lazy" style="object-position:50% 40%"><span>Futevôlei</span></li>
+        <li><img src="assets/fotos/italo-corrida.jpg" alt="Italo correndo uma prova de rua com a camiseta do Velta" loading="lazy" style="object-position:50% 30%"><span>Prova de corrida</span></li>
+        <li><img src="assets/fotos/italo-trofeu.jpg" alt="Italo segurando um troféu de torneio interno de futevôlei na praia" loading="lazy" style="object-position:50% 35%"><span>Torneio interno de futevôlei</span></li>
+      </ul>
     </div>
   </section>
 
